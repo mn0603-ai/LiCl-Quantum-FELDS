@@ -52,6 +52,15 @@ Q1,Q2
 - Quantum wavefunctions
 - Real-space quantum probability densities ρ(x,y,z)
 
+## Citation
+
+If you use this code, please cite:
+
+N. Miura,
+"Quantum FELDS of Lithium-Ion Hydration:
+Real-Space Quantum Probability Densities of the First Hydration Shell"
+(Chemical Physics Letters, submitted)
+
 ## License
 
 MIT License
