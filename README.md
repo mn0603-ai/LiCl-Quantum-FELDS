@@ -13,6 +13,21 @@ Quantum FELDS analysis of aqueous LiCl.
 
 This workflow transforms classical molecular dynamics trajectories into quantum-state-dependent hydration structures through free-energy-landscape quantization.
 
+## Repository Structure
+
+MD/
+    01_LiCl_MD.py
+
+Extract/
+    02_extract_hydration_coordinates.py
+
+QuantumFELDS/
+    03_quantumFELDS.py
+
+Figures/
+    Figures used in the manuscript.
+
+
 ## Workflow
 
 LiCl_1m.pdb
