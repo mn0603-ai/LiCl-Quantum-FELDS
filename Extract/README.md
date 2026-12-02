@@ -1,4 +1,4 @@
-The code includes:
+# The code includes:
 
 Construct R4, Theta4 and Li-centered coordinates
 
@@ -9,4 +9,12 @@ TH : theta1,theta2,theta3,theta4
 
 XYZ : Li-centered oxygen coordinates
 
+
+# Output
+
+rLiO4.npy
+
+thetaLi4.npy
+
+xyz_LiO.npy
 
