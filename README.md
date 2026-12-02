@@ -4,7 +4,6 @@ Reference implementation for "Quantum FELDS of Lithium-Ion Hydration: Real-Space
 Manuscript submitted to
 Chemical Physics Letters
 
-
 Quantum FELDS analysis of aqueous LiCl.
 
 The workflow consists of
@@ -15,6 +14,7 @@ MD simulation
 → Quantum FELDS
 → real-space quantum probability density.
 
+Workflow
 
 LiCl_1m.pdb
 ↓
