@@ -17,12 +17,17 @@ MD simulation
 Workflow
 
 LiCl_1m.pdb
+
 ↓
+
 LiCl_MD.py
+
 ↓
+
 LiCl_1m.dcd
 
 ↓
+
 extract_hydration_coordinates.py
 
 ↓
