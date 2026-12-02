@@ -16,22 +16,39 @@ This workflow transforms classical molecular dynamics trajectories into quantum-
 ## Workflow
 
 LiCl_1m.pdb
+
 ↓
+
 LiCl_MD.py
+
 ↓
+
 LiCl_1m.dcd
+
 ↓
+
 extract_hydration_coordinates.py
+
 ↓
+
 rLiO4.npy
+
 thetaLi4.npy
+
 xyz_LiO.npy
+
 ↓
+
 LiCl_quantumFELDS.py
+
 ↓
+
 F(R3,Θ3)
+
 Q1,Q2
+
 ψ(Q)
+
 ρ(x,y,z)
 
 ## Files
