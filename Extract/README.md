@@ -9,12 +9,10 @@ TH : theta1,theta2,theta3,theta4
 
 XYZ : Li-centered oxygen coordinates
 
+## Output
 
-# Output
+- rLiO4.npy
+- thetaLi4.npy
+- xyz_LiO.npy
 
-rLiO4.npy
-
-thetaLi4.npy
-
-xyz_LiO.npy
 
