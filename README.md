@@ -52,6 +52,17 @@ Q1,Q2
 - Quantum wavefunctions
 - Real-space quantum probability densities ρ(x,y,z)
 
+## Requirements
+
+- Python 3.11+
+- OpenMM
+- MDTraj
+- NumPy
+- SciPy
+- Matplotlib
+- PyVista
+- VTK
+
 ## Citation
 
 If you use this code, please cite:
