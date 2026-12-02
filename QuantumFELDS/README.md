@@ -13,12 +13,9 @@ Schrödinger-equation solution
 projection of quantum probability densities
 
 
-# Outputs
+## Outputs
 
-F(R3,Theta3)
-
-Q1,Q2
-
-Wavefunctions
-
-rho(x,y,z)
+- F(R3,Theta3)
+- Q1, Q2
+- Quantum wavefunctions
+- Real-space quantum probability densities
