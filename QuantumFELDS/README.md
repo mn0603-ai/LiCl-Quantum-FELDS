@@ -1,4 +1,4 @@
-The code includes:
+# The code includes:
 
 molecular trajectory analysis
 
@@ -11,3 +11,14 @@ effective-mass evaluation
 Schrödinger-equation solution
 
 projection of quantum probability densities
+
+
+# Outputs
+
+F(R3,Theta3)
+
+Q1,Q2
+
+Wavefunctions
+
+rho(x,y,z)
