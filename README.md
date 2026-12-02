@@ -1,48 +1,57 @@
 # LiCl Quantum FELDS
-Reference implementation for "Quantum FELDS of Lithium-Ion Hydration: Real-Space Quantum Probability Densities of the First Hydration Shell"
 
-Manuscript submitted to
-Chemical Physics Letters
+Reference implementation accompanying:
+
+**Quantum FELDS of Lithium-Ion Hydration:
+Real-Space Quantum Probability Densities of the First Hydration Shell**
+
+Manuscript submitted to Chemical Physics Letters.
+
+## Overview
 
 Quantum FELDS analysis of aqueous LiCl.
 
-The workflow consists of
+This workflow transforms classical molecular dynamics trajectories into quantum-state-dependent hydration structures through free-energy-landscape quantization.
 
-MD simulation
-→ hydration-coordinate extraction
-→ free-energy landscape construction
-→ Quantum FELDS
-→ real-space quantum probability density.
-
-Workflow
+## Workflow
 
 LiCl_1m.pdb
-
 ↓
-
 LiCl_MD.py
-
 ↓
-
 LiCl_1m.dcd
-
 ↓
-
 extract_hydration_coordinates.py
-
 ↓
-
 rLiO4.npy
 thetaLi4.npy
 xyz_LiO.npy
-
 ↓
-
 LiCl_quantumFELDS.py
-
 ↓
-
-F(R3,Theta3)
+F(R3,Θ3)
 Q1,Q2
 ψ(Q)
 ρ(x,y,z)
+
+## Files
+
+### MD
+- LiCl_MD.py
+
+### Coordinate Extraction
+- extract_hydration_coordinates.py
+
+### Quantum FELDS
+- LiCl_quantumFELDS.py
+
+## Output
+
+- F(R3,Θ3)
+- Q1, Q2
+- Quantum wavefunctions
+- Real-space quantum probability densities ρ(x,y,z)
+
+## License
+
+MIT License
